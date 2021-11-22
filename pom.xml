@@ -44,7 +44,15 @@
 		</dependency>
 	</dependencies>
 	
-	
+	<modules>
+		<module>service-discovery</module>
+		<module>api-gateway</module>
+		<module>user-service</module>
+		<module>product-service</module>
+		<module>order-service</module>
+		<module>shipping-service</module>
+		<module>payment-service</module>
+	</modules>
 	
 	<build>
 		<plugins>
