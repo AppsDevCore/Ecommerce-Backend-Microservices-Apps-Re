@@ -1,6 +1,7 @@
 package com.selimhorri.app.dto;
 
 import java.io.Serializable;
+import java.util.Set;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonInclude.Include;
@@ -29,6 +30,9 @@ public class UserDto implements Serializable {
 	private String email;
 	
 	private String phone;
+	
+	@JsonInclude(value = Include.NON_NULL)
+	private Set<AddressDto> addressDtos;
 	
 	@JsonInclude(value = Include.NON_NULL)
 	private CredentialDto credentialDto;
