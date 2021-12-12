@@ -5,7 +5,6 @@ import java.util.Set;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonInclude.Include;
-import com.selimhorri.app.domain.Order;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -24,7 +23,7 @@ public class CartDto implements Serializable {
 	private Integer userId;
 	
 	@JsonInclude(Include.NON_NULL)
-	private Set<Order> orders;
+	private Set<OrderDto> orderDtos;
 	
 	@JsonInclude(Include.NON_NULL)
 	private UserDto userDto;
